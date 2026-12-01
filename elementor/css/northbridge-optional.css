@@ -1,0 +1,22 @@
+/*
+ * Northbridge — optional CSS polish for the Elementor build.
+ * Paste into Appearance → Customize → Additional CSS (works with Elementor free).
+ * Everything here is progressive: the sections look correct without it.
+ */
+
+/* Balanced line breaks on the headline */
+.nb-hero__headline .elementor-heading-title { text-wrap: balance; }
+
+/* Exact image proportions (overrides the fixed heights set in Elementor) */
+.nb-hero__image img { aspect-ratio: 4 / 5; height: auto !important; }
+@media (max-width: 767px) {
+  .nb-hero__image img { aspect-ratio: 4 / 3; object-position: 50% 58%; }
+}
+
+/* CTA transitions + keyboard focus ring */
+.nb-hero__cta .elementor-button { transition: background-color .2s, border-color .2s, color .2s; white-space: nowrap; }
+.nb-hero__cta .elementor-button:focus-visible { outline: 2px solid #17283D; outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .nb-hero__cta .elementor-button { transition: none; }
+}
