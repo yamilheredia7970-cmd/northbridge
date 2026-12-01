@@ -1,0 +1,6 @@
+{
+  "name": "Northbridge Business Consulting",
+  "description": "Established business consulting firm helping small and mid-sized companies strengthen financial foundations, define strategic priorities, and improve operational performance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
